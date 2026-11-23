@@ -2759,8 +2759,12 @@
   ]
  },
  "Las Vegas GP": {
-  "races": 3,
+  "races": 4,
   "winners": [
+   {
+    "year": 2026,
+    "driver": "Max Verstappen"
+   },
    {
     "year": 2025,
     "driver": "Max Verstappen"
